@@ -1,5 +1,6 @@
 {
   "name": "width-witness",
+  "license": "MIT",
   "version": "0.1.0",
   "private": true,
   "description": "Catch narrow horizontal overflow ranges and turn them into Playwright regression tests.",

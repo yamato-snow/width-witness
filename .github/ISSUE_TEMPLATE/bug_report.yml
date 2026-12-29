@@ -1,0 +1,28 @@
+name: Bug report
+description: Report an unexpected scan result or CLI failure.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [Report vulnerabilities privately](https://github.com/yamato-snow/width-witness/security/advisories/new).
+        Use synthetic content. Remove secrets, private paths and identifying details.
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How can we reproduce this?
+      description: Include the command, width range and a minimal static HTML example if applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What did you expect, and what happened?
+      description: Include affected widths or the exact error message.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: OS, Node.js version, Playwright version and Width Witness commit
+    validations:
+      required: true

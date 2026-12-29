@@ -71,3 +71,7 @@ Width Witness measures `document.documentElement.scrollWidth` against `clientWid
 A visible scrollbar in a headed browser can reduce the viewport width. Use **trusted, static, standards-mode HTML** with local assets. Page JavaScript is disabled and network access is offline. URLs, authenticated apps, animations, lazy content and mobile device emulation are outside the intended scope. Screenshots show the viewport at the top of the page. Review them before sharing. Keep private inputs and output directories out of version control.
 
 Run `npm test` to exercise the CLI, fixtures and generated spec. No API key or service is required.
+
+## Project information
+
+[Contributing](CONTRIBUTING.md) · [Report a vulnerability privately](SECURITY.md) · [MIT license](LICENSE)
