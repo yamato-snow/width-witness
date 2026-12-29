@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest an improvement to Width Witness.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to check?
+      description: Describe a use case with synthetic data and any current workaround.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What output or behavior would help?
+      description: A sample command or expected result is welcome.
+    validations:
+      required: true
