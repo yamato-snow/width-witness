@@ -1,0 +1,7 @@
+node_modules/
+width-witness-report/
+artifacts/
+test-results/
+playwright-report/
+.DS_Store
+*.log

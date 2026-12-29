@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #fcf8ef; color: #193b35; font: 16px Arial, sans-serif; }
+header { display: flex; align-items: center; justify-content: space-between; padding: 18px 14px; border-bottom: 1px solid #d1d6c7; }
+span { font: bold 10px monospace; letter-spacing: 1px; }
+h1 { margin: 22px 14px 16px; font: 36px/1.1 Georgia, serif; letter-spacing: -1.7px; }
+main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; max-width: 416px; margin: auto; }
+article { background: white; border-radius: 12px; overflow: hidden; padding-bottom: 14px; box-shadow: inset 0 0 0 2px #193b35; }
+article div { height: 105px; position: relative; overflow: hidden; }
+.hill { background: radial-gradient(circle at 70% 28%, #ffedb1 0 14px, transparent 15px), #a2d8c1; }
+.sunset { background: radial-gradient(circle at 37% 50%, #ffdd92 0 30px, transparent 31px), #fc9467; }
+article div::before, article div::after { content: ""; position: absolute; inset: 17% 0 0; background: #478874; clip-path: polygon(0 61%, 27% 10%, 60% 74%, 80% 37%, 100% 70%, 100% 100%, 0 100%); }
+article div::after { background: #164d48; transform: scaleX(-1) translateY(20%); }
+.sunset::before { background: #bd5754; inset: 43% 0 0; }
+.sunset::after { background: #783f50; inset: 49% 0 0; }
+b, small { display: block; margin: 11px 14px 0; }
+small { color: #5b6861; margin-top: 4px; }

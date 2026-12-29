@@ -1,0 +1,14 @@
+{
+  "name": "width-witness",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Catch narrow horizontal overflow ranges and turn them into Playwright regression tests.",
+  "type": "module",
+  "bin": { "width-witness": "src/cli.js" },
+  "scripts": {
+    "scan": "node src/cli.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "@playwright/test": "1.66.1" }
+}
