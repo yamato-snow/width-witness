@@ -18,7 +18,7 @@ npx playwright install --only-shell chromium
 npm run scan -- examples/broken.html --out artifacts/before
 ```
 
-The last command **exits 1 on purpose**. Open [the generated report](#what-you-get) at `artifacts/before/index.html` in your browser. Both cards need 200px plus a 16px gap. The grid switches to two columns at 400px, leaving a 16px gap between when the layout changes and when it actually fits.
+The last command **exits 1 on purpose**. Open [the generated report](#what-you-get) at `artifacts/before/index.html` in your browser. Both cards need 200px plus a 16px gap. The grid switches to two columns at 400px, but it needs 416px to fit.
 
 ```text
 16 of 56 widths overflow (375–430px).
@@ -27,7 +27,7 @@ The last command **exits 1 on purpose**. Open [the generated report](#what-you-g
 
 ### Keep the regression test
 
-Run the generated spec twice. The first run catches the defect. The second changes only the input page.
+Run the generated spec twice in headless Chromium (the default). The first run catches the defect. The second changes only the input page.
 
 ```sh
 WW_TARGET=examples/broken.html npx playwright test -c artifacts/before
@@ -68,6 +68,6 @@ Dimensions are integers from 100 through 3840. Use a narrow range for quicker fe
 
 Width Witness measures `document.documentElement.scrollWidth` against `clientWidth` in desktop Chromium after the page loads and fonts settle. It reuses one page for the scan. Each generated test opens a fresh page. A positive difference means document overflow. It does not identify the offending element or detect clipped text and nested scrollers.
 
-Use **trusted, static, standards-mode HTML** with local assets. Page JavaScript is disabled and network access is offline. URLs, authenticated apps, animations, lazy content and mobile device emulation are outside the intended scope. Screenshots show the viewport at the top of the page. Review them before sharing. Keep private inputs and output directories out of version control.
+A visible scrollbar in a headed browser can reduce the viewport width. Use **trusted, static, standards-mode HTML** with local assets. Page JavaScript is disabled and network access is offline. URLs, authenticated apps, animations, lazy content and mobile device emulation are outside the intended scope. Screenshots show the viewport at the top of the page. Review them before sharing. Keep private inputs and output directories out of version control.
 
 Run `npm test` to exercise the CLI, fixtures and generated spec. No API key or service is required.

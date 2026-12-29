@@ -30,6 +30,8 @@ WW_TARGET=examples/fixed.html npx playwright test -c artifacts/before
 npm run scan -- examples/fixed.html --out artifacts/after
 ```
 
+画面を表示するとスクロールバーで幅が変わることがあるため、既定のヘッドレスモードを使います。
+
 最初のテストは399pxと416pxで通り、400pxと415pxで失敗します。[修正版](examples/fixed.html)で変更したのは2列に切り替える幅だけです。同じテストが4件とも通り、375〜430pxの56通りを測り直しても横にはみ出しません。
 
 ![修正後は56通りすべてで画面に収まっています](docs/after.png)
